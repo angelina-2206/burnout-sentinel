@@ -1,0 +1,79 @@
+/* Custom CSS for Burnout Sentinel */
+
+/* Main header styling */
+.main-header {
+    font-size: 2.5rem;
+    color: #1f77b4;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* Metric cards */
+.metric-card {
+    background-color: #f0f2f6;
+    padding: 1rem;
+    border-radius: 10px;
+    margin: 0.5rem;
+    text-align: center;
+}
+
+.risk-high { 
+    color: #ff4b4b; 
+    font-weight: bold; 
+}
+
+.risk-medium { 
+    color: #ffa500; 
+    font-weight: bold; 
+}
+
+.risk-low { 
+    color: #00cc96; 
+    font-weight: bold; 
+}
+
+/* Progress bars */
+.stProgress > div > div {
+    background-color: #1f77b4;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 10px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: #f0f2f6;
+    border-radius: 5px 5px 0 0;
+    padding: 10px 20px;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #1f77b4;
+    color: white;
+}
+
+/* Expander sections */
+.streamlit-expanderHeader {
+    background-color: #f0f2f6;
+    border-radius: 5px;
+}
+
+.streamlit-expanderHeader:hover {
+    background-color: #e0e2e6;
+}
+
+/* Buttons */
+.stButton > button {
+    border-radius: 5px;
+}
+
+.stButton > button[kind="primary"] {
+    background-color: #1f77b4;
+    border: 1px solid #1f77b4;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #f8f9fa;
+}

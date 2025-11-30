@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <linearGradient id="brainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <circle cx="8" cy="8" r="8" fill="url(#brainGradient)"/>
+  <path d="M8 3 C 6 4, 5 5, 5 7 C 5 9, 6 10, 8 11 C 10 10, 11 9, 11 7 C 11 5, 10 4, 8 3 Z" fill="white" opacity="0.8"/>
+  <circle cx="6" cy="6" r="1" fill="#3b82f6"/>
+  <circle cx="10" cy="6" r="1" fill="#3b82f6"/>
+  <circle cx="8" cy="9" r="1" fill="#06b6d4"/>
+</svg>

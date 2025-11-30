@@ -1,0 +1,57 @@
+{
+  "session_id": "8eb5c5d4-8b20-4db8-9378-b9dd3f24bd2b",
+  "timestamp": "2025-11-30T01:25:08.715265",
+  "data_analysis": {
+    "metrics": {
+      "total_meeting_hours": 5.5,
+      "back_to_back_meetings": 0,
+      "after_hours_work": 1,
+      "estimated_focus_time": 34.5,
+      "fragmentation_index": 6,
+      "meeting_count": 6
+    },
+    "overload_analysis": {
+      "warnings": [],
+      "overload_score": 0,
+      "risk_level": "Low"
+    },
+    "daily_breakdown": {
+      "2024-01-15": 6
+    },
+    "analysis_date": "2025-11-30"
+  },
+  "llm_insights": {
+    "patterns": [
+      "High meeting density in mid-week periods",
+      "Multiple back-to-back meetings reducing focus time",
+      "Evening work sessions indicating potential overload"
+    ],
+    "risks": [
+      "Burnout risk from sustained high meeting load",
+      "Reduced deep work capacity affecting productivity"
+    ],
+    "observations": [
+      "Consider consolidating meetings to create focus blocks",
+      "Evaluate necessity of after-hours work sessions"
+    ]
+  },
+  "weekly_summary": {
+    "opening": "Hello! Here's your weekly workload analysis.",
+    "insights": [
+      "Your schedule shows a high density of meetings, particularly in the middle of the week",
+      "Several after-hours work sessions suggest potential work-life balance challenges"
+    ],
+    "suggestions": [
+      "Try to consolidate meetings to create longer focus blocks",
+      "Consider setting boundaries around after-hours work",
+      "Schedule dedicated focus time in your calendar"
+    ],
+    "closing": "Remember to prioritize your well-being while staying productive!"
+  },
+  "concepts_demonstrated": [
+    "Multi-agent System (Sequential Agents)",
+    "Custom Tools (Calendar Analysis)",
+    "Sessions & Memory (InMemorySessionService)",
+    "Context Engineering (Compaction in Summaries)"
+  ]
+}

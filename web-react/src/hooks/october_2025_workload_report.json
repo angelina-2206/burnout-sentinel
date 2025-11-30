@@ -1,0 +1,84 @@
+{
+  "session_id": "237e5526-6d61-420b-99b7-97013d6955fa",
+  "timestamp": "2025-11-30T01:21:21.414257",
+  "data_analysis": {
+    "metrics": {
+      "total_meeting_hours": 140.5,
+      "back_to_back_meetings": 13,
+      "after_hours_work": 14,
+      "estimated_focus_time": 0,
+      "fragmentation_index": 136,
+      "meeting_count": 136
+    },
+    "overload_analysis": {
+      "warnings": [
+        "High meeting load (>20 hours)",
+        "Excessive back-to-back meetings",
+        "Low focus time (<10 hours)",
+        "Significant after-hours work"
+      ],
+      "overload_score": 4,
+      "risk_level": "High"
+    },
+    "daily_breakdown": {
+      "2025-10-01": 6,
+      "2025-10-02": 8,
+      "2025-10-03": 5,
+      "2025-10-06": 4,
+      "2025-10-07": 5,
+      "2025-10-08": 5,
+      "2025-10-09": 7,
+      "2025-10-10": 7,
+      "2025-10-13": 5,
+      "2025-10-14": 6,
+      "2025-10-15": 5,
+      "2025-10-16": 8,
+      "2025-10-17": 6,
+      "2025-10-20": 5,
+      "2025-10-21": 5,
+      "2025-10-22": 5,
+      "2025-10-23": 7,
+      "2025-10-24": 7,
+      "2025-10-27": 5,
+      "2025-10-28": 6,
+      "2025-10-29": 5,
+      "2025-10-30": 8,
+      "2025-10-31": 6
+    },
+    "analysis_date": "2025-11-30"
+  },
+  "llm_insights": {
+    "patterns": [
+      "High meeting density in mid-week periods",
+      "Multiple back-to-back meetings reducing focus time",
+      "Evening work sessions indicating potential overload"
+    ],
+    "risks": [
+      "Burnout risk from sustained high meeting load",
+      "Reduced deep work capacity affecting productivity"
+    ],
+    "observations": [
+      "Consider consolidating meetings to create focus blocks",
+      "Evaluate necessity of after-hours work sessions"
+    ]
+  },
+  "weekly_summary": {
+    "opening": "Hello! Here's your weekly workload analysis.",
+    "insights": [
+      "Your schedule shows a high density of meetings, particularly in the middle of the week",
+      "Several after-hours work sessions suggest potential work-life balance challenges"
+    ],
+    "suggestions": [
+      "Try to consolidate meetings to create longer focus blocks",
+      "Consider setting boundaries around after-hours work",
+      "Schedule dedicated focus time in your calendar"
+    ],
+    "closing": "Remember to prioritize your well-being while staying productive!"
+  },
+  "concepts_demonstrated": [
+    "Multi-agent System (Sequential Agents)",
+    "Custom Tools (Calendar Analysis)",
+    "Sessions & Memory (InMemorySessionService)",
+    "Context Engineering (Compaction in Summaries)"
+  ]
+}

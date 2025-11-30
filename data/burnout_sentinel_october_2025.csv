@@ -1,0 +1,137 @@
+start_time,end_time,title,description,duration_minutes,is_work_hours,meeting_type,priority
+2025-10-01 09:00:00,2025-10-01 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-01 10:30:00,2025-10-01 11:30:00,Project Planning,Q4 roadmap discussion,60,True,internal,high
+2025-10-01 13:00:00,2025-10-01 14:00:00,Client Kickoff,New project initiation,60,True,external,high
+2025-10-01 14:30:00,2025-10-01 15:30:00,Design Review,UI/UX design feedback,60,True,internal,medium
+2025-10-01 16:00:00,2025-10-01 17:00:00,Code Review,PR review and discussion,60,True,internal,medium
+2025-10-01 19:00:00,2025-10-01 20:30:00,Email Catchup,Evening email processing,90,False,internal,low
+2025-10-02 08:30:00,2025-10-02 09:30:00,Manager 1:1,Weekly manager check-in,60,True,internal,high
+2025-10-02 09:30:00,2025-10-02 10:00:00,Quick Sync,Urgent issue discussion,30,True,internal,high
+2025-10-02 10:00:00,2025-10-02 11:00:00,Sprint Planning,Next sprint planning,60,True,internal,high
+2025-10-02 11:00:00,2025-10-02 12:00:00,Architecture Review,System design discussion,60,True,internal,high
+2025-10-02 13:00:00,2025-10-02 14:30:00,Client Workshop,Requirements gathering,90,True,external,high
+2025-10-02 15:00:00,2025-10-02 16:00:00,Stakeholder Update,Executive briefing,60,True,external,high
+2025-10-02 16:30:00,2025-10-02 17:30:00,Team Retrospective,Sprint retrospective,60,True,internal,medium
+2025-10-02 20:00:00,2025-10-02 21:00:00,Study Time,Learning new technologies,60,False,personal,low
+2025-10-03 09:00:00,2025-10-03 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-03 10:30:00,2025-10-03 11:00:00,Quick Design Sync,Design alignment,30,True,internal,medium
+2025-10-03 11:30:00,2025-10-03 12:30:00,Client Presentation,Project demo,60,True,external,high
+2025-10-03 14:00:00,2025-10-03 15:00:00,Technical Deep Dive,Architecture discussion,60,True,internal,high
+2025-10-03 15:30:00,2025-10-03 16:30:00,Code Review Session,PR review,60,True,internal,medium
+2025-10-06 09:00:00,2025-10-06 09:30:00,Team Standup,Daily team synchronization,30,True,internal,medium
+2025-10-06 11:00:00,2025-10-06 12:00:00,Client Check-in,Weekly client update,60,True,external,high
+2025-10-06 13:00:00,2025-10-06 14:00:00,Product Review,Product backlog grooming,60,True,internal,medium
+2025-10-06 16:00:00,2025-10-06 17:00:00,Innovation Time,New ideas discussion,60,True,internal,low
+2025-10-07 09:00:00,2025-10-07 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-07 10:30:00,2025-10-07 11:30:00,Weekly Planning,Next week planning,60,True,internal,high
+2025-10-07 13:00:00,2025-10-07 14:00:00,Client Q&A,Client questions session,60,True,external,high
+2025-10-07 15:00:00,2025-10-07 16:00:00,Documentation Review,Documentation updates,60,True,internal,low
+2025-10-07 18:30:00,2025-10-07 20:00:00,Weekend Planning,Next week preparation,90,False,personal,low
+2025-10-08 09:00:00,2025-10-08 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-08 10:30:00,2025-10-08 11:30:00,Budget Planning,Q4 budget discussion,60,True,internal,high
+2025-10-08 12:00:00,2025-10-08 13:00:00,Lunch with Team,Team building,60,True,internal,low
+2025-10-08 14:00:00,2025-10-08 15:30:00,Vendor Meeting,New tool evaluation,90,True,external,medium
+2025-10-08 16:00:00,2025-10-08 17:00:00,Performance Review,Team performance,60,True,internal,high
+2025-10-09 09:00:00,2025-10-09 09:30:00,Team Standup,Daily team synchronization,30,True,internal,medium
+2025-10-09 10:00:00,2025-10-09 11:00:00,Client Workshop Part 1,Requirements session,60,True,external,high
+2025-10-09 11:00:00,2025-10-09 12:00:00,Client Workshop Part 2,Requirements session,60,True,external,high
+2025-10-09 13:00:00,2025-10-09 14:00:00,Technical Specification,System specs review,60,True,internal,high
+2025-10-09 14:30:00,2025-10-09 15:30:00,API Design,API specification,60,True,internal,high
+2025-10-09 16:00:00,2025-10-09 17:00:00,Database Review,Database schema discussion,60,True,internal,medium
+2025-10-09 19:00:00,2025-10-09 20:30:00,Online Course,Professional development,90,False,personal,low
+2025-10-10 08:00:00,2025-10-10 09:00:00,Early Strategy,Strategic planning,60,True,internal,high
+2025-10-10 09:00:00,2025-10-10 09:30:00,Team Standup,Daily team synchronization,30,True,internal,medium
+2025-10-10 10:00:00,2025-10-10 11:00:00,Client Demo,Feature demonstration,60,True,external,high
+2025-10-10 11:30:00,2025-10-10 12:30:00,UX Review,User experience feedback,60,True,internal,medium
+2025-10-10 13:30:00,2025-10-10 15:00:00,Architecture Workshop,System design,90,True,internal,high
+2025-10-10 15:30:00,2025-10-10 16:30:00,Security Review,Security compliance,60,True,internal,high
+2025-10-10 17:00:00,2025-10-10 18:00:00,Team Building,Team activity,60,False,internal,low
+2025-10-13 09:00:00,2025-10-13 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-13 11:00:00,2025-10-13 12:00:00,Client Status,Project status update,60,True,external,high
+2025-10-13 13:00:00,2025-10-13 14:00:00,Code Quality,Code standards discussion,60,True,internal,medium
+2025-10-13 14:30:00,2025-10-13 15:30:00,Testing Strategy,Test plan review,60,True,internal,medium
+2025-10-13 16:00:00,2025-10-13 17:00:00,Deployment Planning,Release planning,60,True,internal,high
+2025-10-14 09:00:00,2025-10-14 09:30:00,Team Standup,Daily team synchronization,30,True,internal,medium
+2025-10-14 10:00:00,2025-10-14 11:00:00,Weekly Review,Week in review,60,True,internal,medium
+2025-10-14 11:30:00,2025-10-14 12:30:00,Client Feedback,Client feedback session,60,True,external,high
+2025-10-14 13:30:00,2025-10-14 14:30:00,Roadmap Planning,Product roadmap,60,True,internal,high
+2025-10-14 15:00:00,2025-10-14 16:00:00,Innovation Time,Creative thinking,60,True,internal,low
+2025-10-14 18:00:00,2025-10-14 19:30:00,Weekend Reading,Research and reading,90,False,personal,low
+2025-10-15 09:00:00,2025-10-15 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-15 10:30:00,2025-10-15 11:30:00,Project Kickoff,New project start,60,True,internal,high
+2025-10-15 12:00:00,2025-10-15 13:00:00,Client Lunch,Business lunch,60,True,external,medium
+2025-10-15 14:00:00,2025-10-15 15:30:00,Requirements Gathering,Client requirements,90,True,external,high
+2025-10-15 16:00:00,2025-10-15 17:00:00,Technical Planning,Technical approach,60,True,internal,high
+2025-10-16 08:30:00,2025-10-16 09:30:00,Manager 1:1,Weekly manager check-in,60,True,internal,high
+2025-10-16 09:30:00,2025-10-16 10:00:00,Urgent Issue,Critical problem resolution,30,True,internal,high
+2025-10-16 10:00:00,2025-10-16 11:00:00,Sprint Planning,Next sprint planning,60,True,internal,high
+2025-10-16 11:00:00,2025-10-16 12:00:00,Architecture Review,System design,60,True,internal,high
+2025-10-16 13:00:00,2025-10-16 14:30:00,Client Workshop,Requirements workshop,90,True,external,high
+2025-10-16 15:00:00,2025-10-16 16:00:00,Stakeholder Update,Executive update,60,True,external,high
+2025-10-16 16:30:00,2025-10-16 17:30:00,Team Retrospective,Sprint retrospective,60,True,internal,medium
+2025-10-16 20:00:00,2025-10-16 22:00:00,Emergency Fix,Critical production fix,120,False,internal,high
+2025-10-17 09:00:00,2025-10-17 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-17 10:30:00,2025-10-17 11:00:00,Quick Sync,Urgent alignment,30,True,internal,high
+2025-10-17 11:30:00,2025-10-17 12:30:00,Client Demo,Feature demonstration,60,True,external,high
+2025-10-17 14:00:00,2025-10-17 15:00:00,Technical Deep Dive,Technical details,60,True,internal,high
+2025-10-17 15:30:00,2025-10-17 16:30:00,Code Review,PR review session,60,True,internal,medium
+2025-10-17 17:00:00,2025-10-17 18:00:00,Documentation,Documentation work,60,False,internal,low
+2025-10-20 09:00:00,2025-10-20 09:30:00,Team Standup,Daily team synchronization,30,True,internal,medium
+2025-10-20 11:00:00,2025-10-20 12:00:00,Client Check-in,Weekly client update,60,True,external,high
+2025-10-20 13:00:00,2025-10-20 14:00:00,Product Review,Product backlog,60,True,internal,medium
+2025-10-20 14:30:00,2025-10-20 15:30:00,Design Critique,Design feedback,60,True,internal,medium
+2025-10-20 16:00:00,2025-10-20 17:00:00,Process Improvement,Workflow optimization,60,True,internal,medium
+2025-10-21 09:00:00,2025-10-21 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-21 10:30:00,2025-10-21 11:30:00,Weekly Planning,Next week planning,60,True,internal,high
+2025-10-21 13:00:00,2025-10-21 14:00:00,Client Q&A,Client questions,60,True,external,high
+2025-10-21 15:00:00,2025-10-21 16:00:00,Knowledge Sharing,Team knowledge transfer,60,True,internal,low
+2025-10-21 18:00:00,2025-10-21 20:00:00,Weekend Prep,Next week preparation,120,False,personal,low
+2025-10-22 09:00:00,2025-10-22 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-22 10:30:00,2025-10-22 11:30:00,Budget Review,Q4 budget review,60,True,internal,high
+2025-10-22 12:00:00,2025-10-22 13:00:00,Team Lunch,Team building,60,True,internal,low
+2025-10-22 14:00:00,2025-10-22 15:30:00,Vendor Evaluation,New tool assessment,90,True,external,medium
+2025-10-22 16:00:00,2025-10-22 17:00:00,Performance Metrics,Performance review,60,True,internal,high
+2025-10-23 09:00:00,2025-10-23 09:30:00,Team Standup,Daily team synchronization,30,True,internal,medium
+2025-10-23 10:00:00,2025-10-23 11:00:00,Client Workshop,Requirements session,60,True,external,high
+2025-10-23 11:00:00,2025-10-23 12:00:00,Client Workshop Cont,Requirements continued,60,True,external,high
+2025-10-23 13:00:00,2025-10-23 14:00:00,Technical Specs,Technical specifications,60,True,internal,high
+2025-10-23 14:30:00,2025-10-23 15:30:00,API Design,API specifications,60,True,internal,high
+2025-10-23 16:00:00,2025-10-23 17:00:00,Database Design,Database discussion,60,True,internal,medium
+2025-10-23 19:00:00,2025-10-23 21:00:00,Online Training,Skill development,120,False,personal,low
+2025-10-24 08:00:00,2025-10-24 09:00:00,Strategy Session,Strategic planning,60,True,internal,high
+2025-10-24 09:00:00,2025-10-24 09:30:00,Team Standup,Daily team synchronization,30,True,internal,medium
+2025-10-24 10:00:00,2025-10-24 11:00:00,Client Demo,Feature demonstration,60,True,external,high
+2025-10-24 11:30:00,2025-10-24 12:30:00,UX Review,User experience,60,True,internal,medium
+2025-10-24 13:30:00,2025-10-24 15:00:00,Architecture Session,System architecture,90,True,internal,high
+2025-10-24 15:30:00,2025-10-24 16:30:00,Security Audit,Security review,60,True,internal,high
+2025-10-24 17:00:00,2025-10-24 18:00:00,Team Social,Team activity,60,False,internal,low
+2025-10-27 09:00:00,2025-10-27 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-27 11:00:00,2025-10-27 12:00:00,Client Status,Project status,60,True,external,high
+2025-10-27 13:00:00,2025-10-27 14:00:00,Code Standards,Code quality,60,True,internal,medium
+2025-10-27 14:30:00,2025-10-27 15:30:00,Testing Review,Test strategy,60,True,internal,medium
+2025-10-27 16:00:00,2025-10-27 17:00:00,Deployment Prep,Release preparation,60,True,internal,high
+2025-10-28 09:00:00,2025-10-28 09:30:00,Team Standup,Daily team synchronization,30,True,internal,medium
+2025-10-28 10:00:00,2025-10-28 11:00:00,Weekly Review,Week review,60,True,internal,medium
+2025-10-28 11:30:00,2025-10-28 12:30:00,Client Feedback,Client input session,60,True,external,high
+2025-10-28 13:30:00,2025-10-28 14:30:00,Roadmap Session,Product roadmap,60,True,internal,high
+2025-10-28 15:00:00,2025-10-28 16:00:00,Brainstorming,Creative session,60,True,internal,low
+2025-10-28 18:00:00,2025-10-28 20:00:00,Research Time,Learning and research,120,False,personal,low
+2025-10-29 09:00:00,2025-10-29 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-29 10:30:00,2025-10-29 11:30:00,Project Review,Project progress,60,True,internal,high
+2025-10-29 12:00:00,2025-10-29 13:00:00,Client Meeting,Client discussion,60,True,external,medium
+2025-10-29 14:00:00,2025-10-29 15:30:00,Requirements Review,Requirements analysis,90,True,external,high
+2025-10-29 16:00:00,2025-10-29 17:00:00,Technical Discussion,Technical issues,60,True,internal,high
+2025-10-30 08:30:00,2025-10-30 09:30:00,Manager 1:1,Weekly check-in,60,True,internal,high
+2025-10-30 09:30:00,2025-10-30 10:00:00,Urgent Matter,Critical issue,30,True,internal,high
+2025-10-30 10:00:00,2025-10-30 11:00:00,Sprint Planning,Sprint planning,60,True,internal,high
+2025-10-30 11:00:00,2025-10-30 12:00:00,System Design,Architecture discussion,60,True,internal,high
+2025-10-30 13:00:00,2025-10-30 14:30:00,Client Session,Client requirements,90,True,external,high
+2025-10-30 15:00:00,2025-10-30 16:00:00,Executive Briefing,Management update,60,True,external,high
+2025-10-30 16:30:00,2025-10-30 17:30:00,Team Retro,Retrospective,60,True,internal,medium
+2025-10-30 20:00:00,2025-10-30 22:00:00,Production Issue,Emergency fix,120,False,internal,high
+2025-10-31 09:00:00,2025-10-31 10:00:00,Team Standup,Daily team synchronization,60,True,internal,medium
+2025-10-31 10:30:00,2025-10-31 11:00:00,Quick Alignment,Team sync,30,True,internal,high
+2025-10-31 11:30:00,2025-10-31 12:30:00,Client Demo,Feature demo,60,True,external,high
+2025-10-31 14:00:00,2025-10-31 15:00:00,Technical Review,Technical deep dive,60,True,internal,high
+2025-10-31 15:30:00,2025-10-31 16:30:00,PR Review,Code review,60,True,internal,medium
+2025-10-31 17:00:00,2025-10-31 18:00:00,Halloween Party,Team celebration,60,False,internal,low

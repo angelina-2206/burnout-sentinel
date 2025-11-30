@@ -1,0 +1,7 @@
+start_time,end_time,title,description,duration_minutes,is_work_hours
+2024-01-15 09:00:00,2024-01-15 10:00:00,Team Meeting,Weekly sync,60,True
+2024-01-15 10:30:00,2024-01-15 11:00:00,Client Call,Project discussion,30,True
+2024-01-15 13:00:00,2024-01-15 14:00:00,Client Kickoff,New project initiation,60,True
+2024-01-15 14:30:00,2024-01-15 15:30:00,Design Review,UI/UX design feedback,60,True
+2024-01-15 16:00:00,2024-01-15 17:00:00,Code Review,PR review and discussion,60,True
+2024-01-15 19:00:00,2024-01-15 20:00:00,Email Catchup,Evening email processing,60,False

@@ -1,0 +1,21 @@
+start_time,end_time,title,description,duration_minutes,is_work_hours,meeting_type,priority
+2025-11-03 09:00:00,2025-11-03 09:30:00,Team Standup,Daily team synchronization,30,True,internal,medium
+2025-11-03 11:00:00,2025-11-03 12:00:00,Client Kickoff,New project requirements,60,True,external,high
+2025-11-03 14:00:00,2025-11-03 15:30:00,Sprint Planning,Next sprint task allocation,90,True,internal,high
+2025-11-04 10:00:00,2025-11-04 11:00:00,Code Review,PR review and discussion,60,True,internal,medium
+2025-11-04 13:00:00,2025-11-04 14:00:00,One-on-One,Weekly manager check-in,60,True,internal,high
+2025-11-05 09:30:00,2025-11-05 10:30:00,Architecture Review,System design discussion,60,True,internal,high
+2025-11-05 14:00:00,2025-11-05 15:30:00,Stakeholder Update,Executive progress update,90,True,external,high
+2025-11-06 10:00:00,2025-11-06 11:00:00,Retrospective,Sprint retrospective,60,True,internal,medium
+2025-11-10 09:00:00,2025-11-10 09:30:00,Team Standup,Team synchronization,30,True,internal,medium
+2025-11-10 11:00:00,2025-11-10 12:30:00,Client Workshop,Requirements gathering,90,True,external,high
+2025-11-11 14:00:00,2025-11-11 16:00:00,Project Planning,Q4 project planning,120,True,internal,high
+2025-11-12 10:00:00,2025-11-12 11:00:00,Sales Demo,Product demonstration,60,True,external,high
+2025-11-13 13:00:00,2025-11-13 14:30:00,Technical Deep Dive,Database optimization,90,True,internal,medium
+2025-11-14 15:00:00,2025-11-14 17:00:00,Team Training,New tool training,120,True,internal,low
+2025-11-17 09:00:00,2025-11-17 09:30:00,Team Standup,Daily sync,30,True,internal,medium
+2025-11-17 10:00:00,2025-11-17 11:00:00,Code Review,Feature implementation review,60,True,internal,medium
+2025-11-17 11:30:00,2025-11-17 12:30:00,Client Call,Progress update call,60,True,external,high
+2025-11-17 14:00:00,2025-11-17 15:30:00,Technical Discussion,Architecture decisions,90,True,internal,high
+2025-11-17 19:00:00,2025-11-17 20:00:00,Email Catchup,Evening email processing,60,False,internal,low
+2025-11-18 16:00:00,2025-11-18 17:00:00,Documentation,API documentation work,60,True,internal,low
