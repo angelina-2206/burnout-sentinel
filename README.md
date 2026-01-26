@@ -2,7 +2,7 @@
 
 An AI-powered workload analysis system that helps identify burnout risks and provides actionable insights for better work-life balance.
 
-## 🚀 Quick Start
+## Quick Start
 
 There are two ways to run the application:
 
@@ -45,7 +45,7 @@ There are two ways to run the application:
 
 5. Open your browser to http://localhost:8080
 
-## 🧠 Current Features
+## Current Features
 
 - **Multi-Agent System**: Uses AnalyzerAgent and SummarizerAgent for comprehensive analysis
 - **Custom Tools**: Calendar analysis tools for workload pattern detection
@@ -86,7 +86,7 @@ burnout_sentinel/
 └── requirements.txt      # Python dependencies
 ```
 
-## 🎯 Usage
+## Usage
 
 1. **Select Dataset**: Choose between Sample Data, October 2025 Data, or upload your own CSV
 2. **Run Analysis**: Click the "Run Analysis" button to start the cognitive load assessment
@@ -107,7 +107,7 @@ The system demonstrates several capstone concepts:
 - **Context Engineering**: Compaction techniques for efficient LLM processing
 - **AI Integration**: Google's Gemini 2.0 Flash model for natural language processing
 
-## 📊 Data Requirements
+## Data Requirements
 
 For custom CSV uploads, ensure your file includes these columns:
 - `start_time`: Meeting start datetime
@@ -115,9 +115,9 @@ For custom CSV uploads, ensure your file includes these columns:
 - `title`: Meeting title
 - `description`: Meeting description
 - `duration_minutes`: Meeting duration in minutes
-- `is_work_hours`: Boolean indicating if meeting is during work hours
+- `is_work_hours`: Boolean indicating if the meeting is during work hours
 
-## 🔐 API Configuration
+## API Configuration
 
 To enable full AI analysis capabilities, set your Google Gemini API key in a `.env` file:
 ```
@@ -134,7 +134,7 @@ prototype. All numeric metrics, overload analysis, and daily breakdowns are stil
 from the real October 2025 CSV data. Other datasets (sample and uploaded CSVs) continue to
 use live Gemini analysis when configured.
 
-## 🔮 Future Advancements
+## Future Advancements
 
 Features planned for future implementation:
 
