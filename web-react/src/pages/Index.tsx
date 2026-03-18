@@ -6,6 +6,7 @@ import { Brain, Calendar, Clock, Zap, Upload, FileText } from "lucide-react";
 import { motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import useAnalysis from "@/hooks/useAnalysis";
+import { exportToPDF } from "@/utils/pdf-export";
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -148,27 +149,41 @@ const Index = () => {
         transition={{ duration: 0.5 }}
         className="mb-8"
       >
-        <div className="flex items-center space-x-4 mb-2">
-          <motion.div
-            animate={{
-              rotate: [0, 10, -10, 0],
-            }}
-            transition={{
-              duration: 2,
-              repeat: Infinity,
-              ease: "easeInOut",
-            }}
-          >
-            <Brain className="w-10 h-10 text-blue-400" />
-          </motion.div>
-          <div>
-            <h1 className="text-4xl font-bold text-white">
-              Cognitive Load Balancer
-            </h1>
-            <p className="text-slate-400">
-              Your intelligent burnout prevention dashboard
-            </p>
+        <div className="flex items-center justify-between mb-2">
+          <div className="flex items-center space-x-4">
+            <motion.div
+              animate={{
+                rotate: [0, 10, -10, 0],
+              }}
+              transition={{
+                duration: 2,
+                repeat: Infinity,
+                ease: "easeInOut",
+              }}
+            >
+              <Brain className="w-10 h-10 text-blue-400" />
+            </motion.div>
+            <div>
+              <h1 className="text-4xl font-bold text-white">
+                Cognitive Load Balancer
+              </h1>
+              <p className="text-slate-400">
+                Your intelligent burnout prevention dashboard
+              </p>
+            </div>
           </div>
+          
+          {report && (
+            <motion.button
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              onClick={() => exportToPDF(report)}
+              className="flex items-center space-x-2 px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl shadow-lg shadow-emerald-600/20 transition-all font-semibold"
+            >
+              <FileText className="w-5 h-5" />
+              <span>Export PDF Report</span>
+            </motion.button>
+          )}
         </div>
       </motion.div>
 

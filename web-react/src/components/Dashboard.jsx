@@ -6,8 +6,7 @@ import AIInsights from './AIInsights';
 import TechnicalDetails from './TechnicalDetails';
 import MentalHealthSupport from './MentalHealthSupport';
 import useAnalysis from '../hooks/useAnalysis';
-import { jsPDF } from 'jspdf';
-import 'jspdf-autotable';
+import { exportToPDF } from '../utils/pdf-export';
 
 const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
   const { reports, getReport, loading, error, runAnalysis, reset } = useAnalysis();
@@ -127,7 +126,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
       currentY += 7;
       
       warnings.slice(0, 5).forEach((warning) => {
-        const lines = doc.splitTextToSize(`• ${warning}`, 170);
+        const lines = doc.splitTextToSize(`- ${warning}`, 170);
         doc.text(lines, 25, currentY);
         currentY += (lines.length * 6) + 2;
         
@@ -158,7 +157,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
       currentY += 7;
       
       patterns.slice(0, 3).forEach((pattern) => {
-        const lines = doc.splitTextToSize(`• ${pattern}`, 170);
+        const lines = doc.splitTextToSize(`- ${pattern}`, 170);
         doc.text(lines, 25, currentY);
         currentY += (lines.length * 6);
         
@@ -182,7 +181,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
       currentY += 7;
       
       risks.slice(0, 3).forEach((risk) => {
-        const lines = doc.splitTextToSize(`• ${risk}`, 170);
+        const lines = doc.splitTextToSize(`- ${risk}`, 170);
         doc.text(lines, 25, currentY);
         currentY += (lines.length * 6);
         
@@ -206,7 +205,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
       currentY += 7;
       
       observations.slice(0, 3).forEach((observation) => {
-        const lines = doc.splitTextToSize(`• ${observation}`, 170);
+        const lines = doc.splitTextToSize(`- ${observation}`, 170);
         doc.text(lines, 25, currentY);
         currentY += (lines.length * 6);
         
@@ -250,7 +249,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
         doc.setFontSize(12);
         
         weeklySummary.insights.slice(0, 5).forEach((insight) => {
-          const lines = doc.splitTextToSize(`• ${insight}`, 170);
+          const lines = doc.splitTextToSize(`- ${insight}`, 170);
           doc.text(lines, 25, currentY);
           currentY += (lines.length * 6) + 2;
           
@@ -273,7 +272,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
         doc.setFontSize(12);
         
         weeklySummary.suggestions.slice(0, 5).forEach((suggestion) => {
-          const lines = doc.splitTextToSize(`• ${suggestion}`, 170);
+          const lines = doc.splitTextToSize(`- ${suggestion}`, 170);
           doc.text(lines, 25, currentY);
           currentY += (lines.length * 6) + 2;
           
@@ -376,7 +375,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
       doc.text("Warnings:", 20, 130);
       let currentY = 137;
       warnings.slice(0, 5).forEach((warning) => { // Limit to top 5 warnings
-        const lines = doc.splitTextToSize(`• ${warning}`, 170);
+        const lines = doc.splitTextToSize(`- ${warning}`, 170);
         doc.text(lines, 25, currentY);
         currentY += (lines.length * 6) + 2;
         
@@ -413,7 +412,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
       currentY += 18;
       
       patterns.slice(0, 3).forEach((pattern) => { // Limit to top 3 patterns
-        const lines = doc.splitTextToSize(`• ${pattern}`, 170);
+        const lines = doc.splitTextToSize(`- ${pattern}`, 170);
         doc.text(lines, 25, currentY);
         currentY += (lines.length * 6) + 2;
         
@@ -440,7 +439,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
       currentY += 8;
       
       risks.slice(0, 3).forEach((risk) => { // Limit to top 3 risks
-        const lines = doc.splitTextToSize(`• ${risk}`, 170);
+        const lines = doc.splitTextToSize(`- ${risk}`, 170);
         doc.text(lines, 25, currentY);
         currentY += (lines.length * 6) + 2;
         
@@ -490,7 +489,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
       currentY += 8;
       
       insights.slice(0, 3).forEach((insight) => { // Limit to top 3 insights
-        const lines = doc.splitTextToSize(`• ${insight}`, 170);
+        const lines = doc.splitTextToSize(`- ${insight}`, 170);
         doc.text(lines, 25, currentY);
         currentY += (lines.length * 6) + 2;
         
@@ -517,7 +516,7 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
       currentY += 8;
       
       suggestions.slice(0, 5).forEach((suggestion) => { // Limit to top 5 suggestions
-        const lines = doc.splitTextToSize(`• ${suggestion}`, 170);
+        const lines = doc.splitTextToSize(`- ${suggestion}`, 170);
         doc.text(lines, 25, currentY);
         currentY += (lines.length * 6) + 2;
         
@@ -885,25 +884,35 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
           {activeTab === 'insights' && '💡 AI Insights & Recommendations'}
           {activeTab === 'settings' && '⚙️ Settings'}
         </h1>
-        <button 
-          onClick={() => handleOptimizedAnalysis()}
-          disabled={loading}
-          className="bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-medium py-2 px-4 rounded-lg transition duration-200 flex items-center transform hover:scale-105 hover:shadow-md disabled:transform-none btn-primary"
-        >
-          {loading ? (
-            <>
-              <svg className="animate-spin -ml-1 mr-2 h-4 w-4 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
-                <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-              </svg>
-              Analyzing...
-            </>
-          ) : (
-            <>
-              <span className="mr-2">⚡</span> Fast Analysis
-            </>
+        <div className="flex gap-4">
+          {report && (
+            <button
+              onClick={() => exportToPDF(report)}
+              className="bg-emerald-600 hover:bg-emerald-700 text-white font-medium py-2 px-4 rounded-lg transition duration-200 flex items-center transform hover:scale-105 hover:shadow-md btn-secondary"
+            >
+              <span className="mr-2">📄</span> Export PDF
+            </button>
           )}
-        </button>
+          <button 
+            onClick={() => handleOptimizedAnalysis()}
+            disabled={loading}
+            className="bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-medium py-2 px-4 rounded-lg transition duration-200 flex items-center transform hover:scale-105 hover:shadow-md disabled:transform-none btn-primary"
+          >
+            {loading ? (
+              <>
+                <svg className="animate-spin -ml-1 mr-2 h-4 w-4 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                  <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+                  <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                Analyzing...
+              </>
+            ) : (
+              <>
+                <span className="mr-2">⚡</span> Fast Analysis
+              </>
+            )}
+          </button>
+        </div>
       </div>
 
       {error && (
@@ -931,13 +940,21 @@ const Dashboard = ({ activeTab, dataset, fileInputRef }) => {
           <div className="bg-white rounded-xl shadow-md p-6 mt-6">
             <div className="flex justify-between items-center">
               <h3 className="text-lg font-medium heading-4">Download Full Report</h3>
-              <a 
-                href={`data:application/json;charset=utf-8,${encodeURIComponent(JSON.stringify(report, null, 2))}`} 
-                download="burnout_analysis_report.json"
-                className="bg-gray-800 hover:bg-gray-700 text-white font-medium py-2 px-4 rounded-lg transition duration-200 flex items-center transform hover:scale-105 hover:shadow-md btn-secondary"
-              >
-                <span className="mr-2">📥</span> Download JSON
-              </a>
+              <div className="flex gap-4">
+                <button
+                  onClick={() => exportToPDF(report)}
+                  className="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition duration-200 flex items-center transform hover:scale-105 hover:shadow-md btn-primary"
+                >
+                  <span className="mr-2">📄</span> Download PDF
+                </button>
+                <a 
+                  href={`data:application/json;charset=utf-8,${encodeURIComponent(JSON.stringify(report, null, 2))}`} 
+                  download="burnout_analysis_report.json"
+                  className="bg-gray-800 hover:bg-gray-700 text-white font-medium py-2 px-4 rounded-lg transition duration-200 flex items-center transform hover:scale-105 hover:shadow-md btn-secondary"
+                >
+                  <span className="mr-2">📥</span> Download JSON
+                </a>
+              </div>
             </div>
           </div>
         </>

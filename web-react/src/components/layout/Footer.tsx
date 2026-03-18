@@ -194,7 +194,7 @@ export const Footer = () => {
             className="flex space-x-6"
           >
             {[
-              { icon: Github, label: "GitHub", href: "#" },
+              { icon: Github, label: "GitHub", href: "https://github.com/angelina-2206/burnout-sentinel" },
               { icon: BookOpen, label: "Docs", href: "#" },
               { icon: HelpCircle, label: "Support", href: "#" },
             ].map((link) => (

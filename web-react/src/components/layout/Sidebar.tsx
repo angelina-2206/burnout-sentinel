@@ -12,7 +12,7 @@ const navigationItems = [
   {
     icon: LayoutDashboard,
     label: "Overview",
-    path: "/",
+    path: "/dashboard",
     gradient: "from-blue-600 to-cyan-500",
   },
   {

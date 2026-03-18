@@ -33,14 +33,13 @@ class PDFReportGenerator(FPDF):
         
     def add_text(self, text: str):
         self.set_font("Arial", size=10)
-        self.multi_cell(0, 6, text)
+        self.multi_cell(self.epw, 6, text)
         self.ln(2)
         
     def add_list(self, items: list):
         self.set_font("Arial", size=10)
         for item in items:
-            self.cell(5, 6, "•", align="L")
-            self.multi_cell(0, 6, str(item))
+            self.multi_cell(self.epw, 6, f"- {item}")
         self.ln(2)
         
     def add_table(self, headers: list, data: list):
@@ -141,7 +140,7 @@ def generate_pdf_report(report_data: Dict[str, Any], dataset_name: str) -> bytes
         pdf.add_list(concepts)
     
     # Return PDF as bytes
-    return pdf.output(dest="S").encode('latin1')
+    return pdf.output()
 
 
 def generate_summary_pdf(report_data: Dict[str, Any], dataset_name: str) -> bytes:
@@ -199,8 +198,7 @@ def generate_summary_pdf(report_data: Dict[str, Any], dataset_name: str) -> byte
         pdf.set_font("Arial", size=10)
         pdf.cell(0, 6, "Warnings:", ln=True)
         for warning in warnings[:5]:  # Limit to top 5 warnings
-            pdf.cell(5, 6, "•", align="L")
-            pdf.multi_cell(0, 6, str(warning))
+            pdf.multi_cell(pdf.epw, 6, f"- {warning}")
         pdf.ln(3)
     
     # Add AI Insights summary
@@ -216,8 +214,7 @@ def generate_summary_pdf(report_data: Dict[str, Any], dataset_name: str) -> byte
         pdf.cell(0, 8, "Patterns Detected:", ln=True)
         pdf.set_font("Arial", size=10)
         for pattern in patterns[:3]:  # Limit to top 3 patterns
-            pdf.cell(5, 6, "•", align="L")
-            pdf.multi_cell(0, 6, str(pattern))
+            pdf.multi_cell(pdf.epw, 6, f"- {pattern}")
         pdf.ln(3)
     
     risks = llm_insights.get("risks", [])
@@ -226,8 +223,7 @@ def generate_summary_pdf(report_data: Dict[str, Any], dataset_name: str) -> byte
         pdf.cell(0, 8, "Identified Risks:", ln=True)
         pdf.set_font("Arial", size=10)
         for risk in risks[:3]:  # Limit to top 3 risks
-            pdf.cell(5, 6, "•", align="L")
-            pdf.multi_cell(0, 6, str(risk))
+            pdf.multi_cell(pdf.epw, 6, f"- {risk}")
         pdf.ln(3)
     
     # Add Weekly Summary
@@ -249,8 +245,7 @@ def generate_summary_pdf(report_data: Dict[str, Any], dataset_name: str) -> byte
         pdf.cell(0, 8, "Key Insights:", ln=True)
         pdf.set_font("Arial", size=10)
         for insight in insights[:3]:  # Limit to top 3 insights
-            pdf.cell(5, 6, "•", align="L")
-            pdf.multi_cell(0, 6, str(insight))
+            pdf.multi_cell(pdf.epw, 6, f"- {insight}")
         pdf.ln(3)
     
     suggestions = weekly_summary.get("suggestions", [])
@@ -259,8 +254,7 @@ def generate_summary_pdf(report_data: Dict[str, Any], dataset_name: str) -> byte
         pdf.cell(0, 8, "Actionable Suggestions:", ln=True)
         pdf.set_font("Arial", size=10)
         for suggestion in suggestions[:5]:  # Limit to top 5 suggestions
-            pdf.cell(5, 6, "•", align="L")
-            pdf.multi_cell(0, 6, str(suggestion))
+            pdf.multi_cell(pdf.epw, 6, f"- {suggestion}")
         pdf.ln(3)
     
     closing = weekly_summary.get("closing")
@@ -269,7 +263,7 @@ def generate_summary_pdf(report_data: Dict[str, Any], dataset_name: str) -> byte
         pdf.multi_cell(0, 6, closing)
     
     # Return PDF as bytes
-    return pdf.output(dest="S").encode('latin1')
+    return pdf.output()
 
 
 def export_report_to_pdf_and_json(report_data: Dict[str, Any], dataset_name: str) -> tuple:

@@ -5,7 +5,8 @@ import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import useAnalysis from "@/hooks/useAnalysis";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, PieChart, Pie, Cell, LineChart, Line } from "recharts";
-import { Calendar, Clock, Users, TrendingUp, AlertTriangle, Lightbulb } from "lucide-react";
+import { Calendar, Clock, Users, TrendingUp, AlertTriangle, Lightbulb, FileText } from "lucide-react";
+import { exportToPDF } from "@/utils/pdf-export";
 
 const COLORS = ["#3b82f6", "#06b6d4", "#10b981", "#f59e0b"];
 const MEETING_COLOR = "#06b6d4";
@@ -149,9 +150,22 @@ const Analytics = () => {
             <h1 className="text-3xl font-bold text-white">Analytics Dashboard</h1>
             <p className="text-slate-400">Detailed insights into your workload patterns</p>
           </div>
-          <Badge variant="outline" className="text-sm border-slate-700 bg-slate-800 text-slate-300">
-            Last Updated: {report.timestamp ? new Date(report.timestamp).toLocaleDateString() : 'N/A'}
-          </Badge>
+          <div className="flex items-center gap-4">
+            <Badge variant="outline" className="text-sm border-slate-700 bg-slate-800 text-slate-300">
+              Last Updated: {report.timestamp ? new Date(report.timestamp).toLocaleDateString() : 'N/A'}
+            </Badge>
+            {report && (
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                onClick={() => exportToPDF(report)}
+                className="flex items-center space-x-2 px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg shadow-lg shadow-emerald-600/20 transition-all text-sm font-medium"
+              >
+                <FileText className="w-4 h-4" />
+                <span>Export PDF</span>
+              </motion.button>
+            )}
+          </div>
         </motion.div>
 
         {/* Tabs */}

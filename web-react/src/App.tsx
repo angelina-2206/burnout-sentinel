@@ -9,6 +9,8 @@ import Insights from "./pages/Insights";
 import Settings from "./pages/Settings";
 import NotFound from "./pages/NotFound";
 
+import Landing from "./pages/Landing";
+
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -18,7 +20,8 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Index />} />
+          <Route path="/" element={<Landing />} />
+          <Route path="/dashboard" element={<Index />} />
           <Route path="/analytics" element={<Analytics />} />
           <Route path="/insights" element={<Insights />} />
           <Route path="/settings" element={<Settings />} />

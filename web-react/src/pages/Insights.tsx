@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { useEffect } from "react";
 import useAnalysis from "@/hooks/useAnalysis";
 import { AlertTriangle, Lightbulb, TrendingUp, Shield, FileText } from "lucide-react";
+import { exportToPDF } from "@/utils/pdf-export";
 
 const Insights = () => {
   const { getReport, loading, error, activeDataset } = useAnalysis();
@@ -106,12 +107,25 @@ const Insights = () => {
             <h1 className="text-3xl font-bold text-foreground">AI Insights</h1>
             <p className="text-muted-foreground">Intelligent recommendations powered by LLM analysis</p>
           </div>
-          <Badge 
-            variant="outline" 
-            className={`text-sm bg-gradient-to-r ${riskColors.badge} text-white px-3 py-1`}
-          >
-            Risk Level: {riskLevel}
-          </Badge>
+          <div className="flex items-center gap-4">
+            <Badge 
+              variant="outline" 
+              className={`text-sm bg-gradient-to-r ${riskColors.badge} text-white px-3 py-1`}
+            >
+              Risk Level: {riskLevel}
+            </Badge>
+            {report && (
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                onClick={() => exportToPDF(report)}
+                className="flex items-center space-x-2 px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg shadow-lg shadow-emerald-600/20 transition-all text-sm font-medium"
+              >
+                <FileText className="w-4 h-4" />
+                <span>Export PDF</span>
+              </motion.button>
+            )}
+          </div>
         </motion.div>
 
         {/* Weekly Summary */}
